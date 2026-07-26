@@ -1,0 +1,6 @@
+{
+  "name": "AI 맞춤형 영어 단어장",
+  "description": "고등학생을 위한 AI 영어 단어 생성, 연상 기억 팁, 단어장 저장 및 4지선다 복습 퀴즈 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
